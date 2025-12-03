@@ -1,0 +1,120 @@
+/* Custom styles for Harry Potter Characters App */
+
+/* ============================================
+   CSS Variables - House Colors
+   ============================================ */
+:root {
+    --gryffindor-primary: #740001;
+    --gryffindor-secondary: #D3A625;
+    --slytherin-primary: #1A472A;
+    --slytherin-secondary: #5D5D5D;
+    --ravenclaw-primary: #0E1A40;
+    --ravenclaw-secondary: #946B2D;
+    --hufflepuff-primary: #FFD800;
+    --hufflepuff-secondary: #000000;
+}
+
+/* ============================================
+   Base Styles
+   ============================================ */
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+main {
+    flex: 1;
+}
+
+/* ============================================
+   Hero Section
+   ============================================ */
+.hero-section {
+    /* Add your hero background/styling here */
+}
+
+/* ============================================
+   Character Cards
+   ============================================ */
+.character-card {
+    cursor: pointer;
+    transition: transform 0.2s ease-in-out;
+}
+
+.character-card:hover {
+    transform: translateY(-5px);
+}
+
+.character-card .card-img-top {
+    height: 300px;
+    object-fit: cover;
+}
+
+/* Placeholder image styling */
+.character-card .placeholder-image {
+    height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #e9ecef;
+}
+
+/* ============================================
+   House Badge Colors
+   ============================================ */
+.badge-gryffindor {
+    background-color: var(--gryffindor-primary);
+    color: var(--gryffindor-secondary);
+}
+
+.badge-slytherin {
+    background-color: var(--slytherin-primary);
+    color: #fff;
+}
+
+.badge-ravenclaw {
+    background-color: var(--ravenclaw-primary);
+    color: var(--ravenclaw-secondary);
+}
+
+.badge-hufflepuff {
+    background-color: var(--hufflepuff-primary);
+    color: var(--hufflepuff-secondary);
+}
+
+/* ============================================
+   Detail Page
+   ============================================ */
+#characterDetail img {
+    max-height: 500px;
+    object-fit: cover;
+}
+
+.character-info p {
+    margin-bottom: 0.5rem;
+}
+
+/* ============================================
+   Loading Spinner
+   ============================================ */
+#loading {
+    padding: 3rem 0;
+}
+
+/* ============================================
+   Footer
+   ============================================ */
+footer {
+    margin-top: auto;
+}
+
+/* ============================================
+   Responsive Adjustments
+   ============================================ */
+@media (max-width: 768px) {
+    .character-card .card-img-top {
+        height: 200px;
+    }
+}
